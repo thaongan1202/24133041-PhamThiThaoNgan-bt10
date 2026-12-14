@@ -1,0 +1,47 @@
+body {
+    background: #f5f7fc;
+    color: #172554;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+main {
+    max-width: 1020px;
+}
+
+input, button {
+    font: inherit;
+}
+
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    background: #f1f5f9;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+#feedback {
+    min-height: 1.5rem;
+}
+
+img.avatar {
+    border-radius: 50%;
+}
+
+.card {
+    border-radius: 16px;
+}
+
+summary {
+    cursor: pointer;
+}
+
+.token-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.82rem;
+    word-break: break-all;
+}
